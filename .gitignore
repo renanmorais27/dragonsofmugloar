@@ -1,0 +1,23 @@
+# Logs
+logs
+*.log
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+coverage
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

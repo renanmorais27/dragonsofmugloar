@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+*.md
+coverage
+drizzle
+.git
+.gitignore
+vitest.config.ts
+.oxlintrc.json
+.oxfmtrc.json
+.vscode
+*.log

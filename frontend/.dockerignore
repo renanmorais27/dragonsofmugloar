@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+coverage
+playwright-report
+test-results
+e2e
+docs
+.agents
+.git
+.gitignore
+.vscode
+.eslintcache
+*.log
+*.local

@@ -1,0 +1,200 @@
+{
+  "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+  "runs": [
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "khQAq0iS",
+      "finalScore": 1596,
+      "turnsPlayed": 35,
+      "tasksSolved": 23,
+      "tasksFailed": 5,
+      "goldSpent": 1100,
+      "provisionsBought": {
+        "Healing potion": 4,
+        "Potion of Awesome Wings": 2,
+        "Book of Megatricks": 1
+      },
+      "timestamp": "2026-07-29T01:14:12.980Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "ZOqbMLXW",
+      "finalScore": 1050,
+      "turnsPlayed": 30,
+      "tasksSolved": 19,
+      "tasksFailed": 5,
+      "goldSpent": 800,
+      "provisionsBought": {
+        "Healing potion": 4,
+        "Claw Honing": 1,
+        "Book of Megatricks": 1
+      },
+      "timestamp": "2026-07-31T01:54:25.638Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "EMJCCugH",
+      "finalScore": 1065,
+      "turnsPlayed": 25,
+      "tasksSolved": 20,
+      "tasksFailed": 2,
+      "goldSpent": 650,
+      "provisionsBought": {
+        "Book of Megatricks": 1,
+        "Healing potion": 1,
+        "Iron Plating": 1
+      },
+      "timestamp": "2026-07-31T01:54:57.386Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "wBRBAYxS",
+      "finalScore": 1061,
+      "turnsPlayed": 32,
+      "tasksSolved": 19,
+      "tasksFailed": 6,
+      "goldSpent": 850,
+      "provisionsBought": {
+        "Healing potion": 5,
+        "Claw Honing": 1,
+        "Iron Plating": 1
+      },
+      "timestamp": "2026-07-31T01:55:39.386Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "Y4RDwWuN",
+      "finalScore": 1110,
+      "turnsPlayed": 31,
+      "tasksSolved": 20,
+      "tasksFailed": 5,
+      "goldSpent": 800,
+      "provisionsBought": {
+        "Claw Honing": 1,
+        "Healing potion": 4,
+        "Potion of Awesome Wings": 1
+      },
+      "timestamp": "2026-07-31T01:56:18.120Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "RHOD40Cn",
+      "finalScore": 1109,
+      "turnsPlayed": 23,
+      "tasksSolved": 18,
+      "tasksFailed": 2,
+      "goldSpent": 650,
+      "provisionsBought": {
+        "Potion of Awesome Wings": 1,
+        "Healing potion": 1,
+        "Book of Megatricks": 1
+      },
+      "timestamp": "2026-07-31T01:56:48.104Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "THJKeft1",
+      "finalScore": 1022,
+      "turnsPlayed": 23,
+      "tasksSolved": 18,
+      "tasksFailed": 2,
+      "goldSpent": 650,
+      "provisionsBought": {
+        "Iron Plating": 1,
+        "Potion of Awesome Wings": 1,
+        "Healing potion": 1
+      },
+      "timestamp": "2026-07-31T01:57:18.106Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "RyfeifIZ",
+      "finalScore": 1020,
+      "turnsPlayed": 29,
+      "tasksSolved": 18,
+      "tasksFailed": 5,
+      "goldSpent": 800,
+      "provisionsBought": {
+        "Healing potion": 4,
+        "Iron Plating": 1,
+        "Book of Megatricks": 1
+      },
+      "timestamp": "2026-07-31T01:57:54.469Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "5JMrfUWu",
+      "finalScore": 1076,
+      "turnsPlayed": 29,
+      "tasksSolved": 16,
+      "tasksFailed": 6,
+      "goldSpent": 850,
+      "provisionsBought": {
+        "Healing potion": 5,
+        "Iron Plating": 1,
+        "Claw Honing": 1
+      },
+      "timestamp": "2026-07-31T01:58:30.268Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "EwPpYwsY",
+      "finalScore": 1090,
+      "turnsPlayed": 24,
+      "tasksSolved": 17,
+      "tasksFailed": 3,
+      "goldSpent": 700,
+      "provisionsBought": {
+        "Claw Honing": 1,
+        "Healing potion": 2,
+        "Iron Plating": 1
+      },
+      "timestamp": "2026-07-31T01:58:57.592Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "21TwtpXr",
+      "finalScore": 1097,
+      "turnsPlayed": 26,
+      "tasksSolved": 19,
+      "tasksFailed": 3,
+      "goldSpent": 700,
+      "provisionsBought": {
+        "Iron Plating": 1,
+        "Healing potion": 2,
+        "Potion of Awesome Wings": 1
+      },
+      "timestamp": "2026-07-31T01:59:30.312Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "PSIkbitS",
+      "finalScore": 1117,
+      "turnsPlayed": 29,
+      "tasksSolved": 20,
+      "tasksFailed": 4,
+      "goldSpent": 750,
+      "provisionsBought": {
+        "Healing potion": 3,
+        "Claw Honing": 1,
+        "Iron Plating": 1
+      },
+      "timestamp": "2026-07-31T02:20:57.020Z"
+    },
+    {
+      "strategy": "Estimated Value no Stealing + Picky item Optimal Life + Never investigate",
+      "gameId": "bxnqQ8Ia",
+      "finalScore": 1050,
+      "turnsPlayed": 25,
+      "tasksSolved": 18,
+      "tasksFailed": 3,
+      "goldSpent": 700,
+      "provisionsBought": {
+        "Healing potion": 2,
+        "Claw Honing": 1,
+        "Potion of Awesome Wings": 1
+      },
+      "timestamp": "2026-07-31T02:26:59.977Z"
+    }
+  ]
+}

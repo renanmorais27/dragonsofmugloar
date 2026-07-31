@@ -1,0 +1,107 @@
+/* ── Parchment Paper Panel ── */
+.paper-panel {
+  position: relative;
+  background-color: var(--color-parchment);
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 4px,
+    rgba(139, 90, 43, 0.015) 4px,
+    rgba(139, 90, 43, 0.015) 5px
+  );
+  border: 2px solid var(--color-parchment-border);
+  border-radius: var(--ui-radius);
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.paper-panel ::selection {
+  background: rgba(217, 119, 6, 0.2);
+  color: var(--color-parchment-ink);
+}
+
+/* ── Dog-ear fold ── */
+.paper-panel::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 22px 22px;
+  border-color: transparent transparent rgba(0, 0, 0, 0.06) transparent;
+  pointer-events: none;
+}
+
+/* ── Paper list item (ledger-style rows) ── */
+.paper-list-item {
+  border-bottom: 1px dashed var(--color-parchment-border);
+  width: 100%;
+  text-align: left;
+  transition: background 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.paper-list-item:last-child {
+  border-bottom: none;
+  padding-bottom: 1rem;
+}
+
+.paper-list-item:hover {
+  background: rgba(212, 197, 160, 0.12);
+}
+
+.paper-list-item:active {
+  background: rgba(212, 197, 160, 0.2);
+}
+
+/* ── Paper ink divider ── */
+.paper-divider {
+  border-color: var(--color-parchment-border) !important;
+  border-style: dashed !important;
+}
+
+/* ── Ink stamp (for badges/tags on parchment) ── */
+.paper-stamp {
+  border: 1px solid rgba(212, 197, 160, 0.5);
+  background: rgba(245, 240, 225, 0.6);
+}
+
+/* ── Dark parchment (inverted paper in dark mode) ── */
+.dark .paper-panel {
+  background-color: var(--color-parchment-dark);
+  border-color: var(--color-parchment-border-dark);
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.dark .paper-panel::after {
+  border-color: transparent transparent rgba(255, 255, 255, 0.06) transparent;
+}
+
+.dark .paper-list-item {
+  border-bottom-color: var(--color-parchment-border-dark);
+}
+
+.dark .paper-list-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.dark .paper-list-item:active {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.dark .paper-stamp {
+  border-color: rgba(74, 58, 44, 0.5);
+  background: rgba(45, 36, 28, 0.6);
+}
+
+.dark .paper-divider {
+  border-color: var(--color-parchment-border-dark) !important;
+}

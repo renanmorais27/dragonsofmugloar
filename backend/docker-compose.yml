@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17
+    ports:
+      - '5433:5432'
+    environment:
+      POSTGRES_DB: mugloar
+      POSTGRES_USER: mugloar
+      POSTGRES_PASSWORD: mugloar
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

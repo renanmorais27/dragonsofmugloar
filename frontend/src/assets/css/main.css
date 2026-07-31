@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Didact+Gothic&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+@import './base.css';
+@import './paper.css';
+@import './animations.css';
+
+@theme {
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Nunito', 'Georgia', serif;
+  --font-sans: 'Nunito', 'Georgia', serif;
+
+  --color-parchment: #f5f0e1;
+  --color-parchment-dark: #2d241c;
+  --color-parchment-deep: #3d3228;
+  --color-parchment-border: #d4c5a0;
+  --color-parchment-border-dark: #4a3a2c;
+  --color-parchment-border-deep: #5c4a3a;
+  --color-parchment-ink: #1c1917;
+  --color-page: #e5c7a5;
+  --color-page-dark: #1a0f0a;
+}
+
+:root {
+  --ui-radius: 0.5rem;
+}
